@@ -122,8 +122,7 @@ export function RecipeDetailsPage({ onFavoriteIdsSync }: RecipeDetailsPageProps)
         <Button component={RouterLink} to="/" startIcon={<ArrowBackIcon />} color="inherit">
           Back to recipes
         </Button>
-        <Chip label="GraphQL Query · recipe(id)" size="small" color="secondary" variant="outlined" />
-      </Stack>
+         </Stack>
 
       <Paper
         elevation={0}

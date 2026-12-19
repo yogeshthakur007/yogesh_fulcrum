@@ -1,4 +1,4 @@
-import { Box, Chip, Grid2 as Grid, Paper, Stack, Typography } from '@mui/material';
+import { Box, Grid2 as Grid, Paper, Stack, Typography } from '@mui/material';
 import LocalFireDepartmentIcon from '@mui/icons-material/LocalFireDepartment';
 import type { Nutrition } from '../types/recipe';
 
@@ -33,8 +33,7 @@ export function NutritionPanel({ nutrition }: NutritionPanelProps) {
             Estimated Nutrition per Serving
           </Typography>
         </Stack>
-        <Chip label="GraphQL Orchestrated" size="small" color="secondary" variant="outlined" />
-      </Stack>
+       </Stack>
 
       <Grid container spacing={1.5}>
         {macros.map((macro) => (
